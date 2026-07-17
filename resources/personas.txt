@@ -1,0 +1,8 @@
+Cliente;Maria Gonzalez;12345678-5;Av. Lago 123;Llanquihue;Los Lagos;maria.gonzalez@mail.com;Frecuente
+Guia;Camila Soto;9876543-3;Calle Volcan 45;Puerto Varas;Los Lagos;Ecoturismo;5
+Proveedor;Juan Perez;11111111-1;Ruta 5 Sur km 10;Puerto Montt;Los Lagos;Sabores del Sur;Catering
+Cliente;Pedro Rojas;17654321-3;Los Aromos 87;Frutillar;Los Lagos;pedro.rojas@mail.com;Nuevo
+Guia;Diego Ruiz;20123456-5;Camino Real 200;Llanquihue;Los Lagos;Historia y cultura;8
+Proveedor;Ana Munoz;15987654-3;Av. Costanera 12;Puerto Varas;Los Lagos;Transportes del Sur;Transporte
+Cliente;Sofia Vera;8456123-1;Pasaje Los Notros 5;Puerto Montt;Los Lagos;sofia.vera@mail.com;Frecuente
+Cliente;RUT MALO;12345678-9;Calle Falsa 123;Llanquihue;Los Lagos;correo@mail.com;Nuevo

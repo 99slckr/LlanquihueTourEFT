@@ -1,0 +1,6 @@
+Ruta Gastronomica del Lago;Gastronomico;35000;4
+Travesia Volcan Osorno;Lacustre;28000;2
+Herencia Alemana de Frutillar;Cultural;22000;3
+Ruta del Curanto;Gastronomico;40000;5
+Kayak al Amanecer;Lacustre;18000;2
+Teatro del Lago;Cultural;15000;2
